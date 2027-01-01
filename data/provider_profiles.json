@@ -429,7 +429,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -742,7 +742,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ably.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -857,7 +857,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.abstractapi.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -1013,7 +1013,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.abuseipdb.com/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -1131,7 +1131,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.accuweather.com/documentation/overview",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -1391,7 +1391,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://stock.adobe.com/plans",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -1664,7 +1664,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.adyen.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -1765,7 +1765,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -1935,7 +1935,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aerodatabox.com/pricing/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -2918,7 +2918,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.ai21.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -3231,7 +3231,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-research-2026-09-26",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.airtable.com/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -3496,7 +3496,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-research-2026-09-26",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.alchemy.com/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -3607,7 +3607,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-research-2026-09-26",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.algolia.com/pricing/",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -3820,7 +3820,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-research-2026-09-26",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://alpaca.markets/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -3980,7 +3980,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.alphavantage.co/premium/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -4200,7 +4200,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.amadeus.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -4411,7 +4411,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aws.amazon.com/comprehend/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -4466,7 +4466,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aws.amazon.com/polly/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -4520,7 +4520,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://affiliate-program.amazon.com/help/node/topic/GQ6JH4K8C3C7N5ZK",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -4576,7 +4576,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aws.amazon.com/rekognition/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -4631,7 +4631,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aws.amazon.com/transcribe/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -4684,7 +4684,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aws.amazon.com/translate/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -4839,7 +4839,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.getambee.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -5048,7 +5048,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://amplitude.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -5566,7 +5566,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.anthropic.com/pricing#api",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -6041,7 +6041,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.api-baseball.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -6095,7 +6095,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.api-basketball.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -6150,7 +6150,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.api-football.com/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -7076,7 +7076,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.apple.com/programs/whats-included/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -7900,7 +7900,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://arxiv.org/help/api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -8007,7 +8007,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.assemblyai.com/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -8429,7 +8429,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://api.developer.attomdata.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -8640,7 +8640,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://auth0.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -9002,7 +9002,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aviationstack.com/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -9109,7 +9109,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-research-2026-09-26",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aws.amazon.com/free/",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -9269,7 +9269,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aylien.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -9887,7 +9887,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.balldontlie.io/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -10196,7 +10196,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.bandwidth.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -10558,7 +10558,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.baseten.co/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -10714,7 +10714,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://develop.battle.net/documentation",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -11792,7 +11792,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.bigcommerce.com/essentials/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -12000,7 +12000,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.binance.com/en/fee/trading",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -12171,7 +12171,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.microsoft.com/en-us/maps/licensing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -12239,7 +12239,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/search-api/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -12911,7 +12911,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://bitly.com/pages/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -14258,7 +14258,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://blynk.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -14617,7 +14617,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.booking.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -15130,7 +15130,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.braintreepayments.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -15909,7 +15909,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.brevo.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -16014,7 +16014,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.bridgedataoutput.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -16121,7 +16121,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://brightdata.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -16438,7 +16438,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://bscscan.com/apis",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -17465,7 +17465,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://calendarific.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -18749,7 +18749,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://data.cdc.gov",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -19008,7 +19008,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.censys.com/docs/platform-credits-free-starter",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -19165,7 +19165,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_status": "official-primary-source",
     "authentication": "API key",
     "protocols": [
@@ -21328,7 +21328,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.clarifai.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -21789,7 +21789,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://clearbit.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -21941,7 +21941,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://clearout.io/pricing-guide/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -22097,7 +22097,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.clicksend.com/us/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -22612,7 +22612,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-research-2026-09-26",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.cloudflare.com/plans/",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -22720,7 +22720,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_status": "official-primary-source",
     "authentication": "Cloudflare account/token",
     "protocols": [
@@ -22779,7 +22779,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cloudinary.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -23138,7 +23138,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.cms.gov/data-api/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -23803,7 +23803,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cohere.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -23914,7 +23914,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.coinapi.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -24033,7 +24033,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.coinbase.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -24405,7 +24405,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.coingecko.com/en/api/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -24782,7 +24782,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://coinmarketcap.com/api/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -26141,7 +26141,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.contentful.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -28503,7 +28503,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -29018,7 +29018,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.cryptocompare.com/enterprise/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -29706,7 +29706,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://currencylayer.com/product",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -29926,7 +29926,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://currentsapi.services/en/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -30812,7 +30812,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://data.europa.eu/en",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -30867,7 +30867,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://api.data.gov/docs/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -31283,7 +31283,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://data.world/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -32052,7 +32052,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://deepai.org/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -32205,7 +32205,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_status": "official-primary-source",
     "authentication": "API key",
     "protocols": [
@@ -32263,7 +32263,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://deepinfra.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -32314,7 +32314,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://support.deepl.com/hc/en-us/articles/360020685720-Usage-count-and-billing-in-DeepL-API",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -32368,7 +32368,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://api-docs.deepseek.com/quick_start/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -32474,7 +32474,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.deezer.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -33257,7 +33257,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cloud.google.com/dialogflow/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -33417,7 +33417,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.diffbot.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -33623,7 +33623,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.digitalocean.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -33945,7 +33945,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.discogs.com/developers",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -34049,7 +34049,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://discord.com/developers/docs/intro",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -36469,7 +36469,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.ebay.com/develop/get-started/api-call-limits",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -36896,7 +36896,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.edamam.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -37403,7 +37403,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_status": "official-primary-source",
     "authentication": "API key",
     "protocols": [
@@ -37665,7 +37665,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.emailjs.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -38531,7 +38531,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://estated.com/pdfs/api-pricing.pdf",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -38638,7 +38638,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://etherscan.io/apis",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -38795,7 +38795,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.etsy.com/legal/api/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -39101,7 +39101,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -39565,7 +39565,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.exchangerate-api.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -40352,7 +40352,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.facebook.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -40714,7 +40714,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://fal.ai/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -40922,7 +40922,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://fauna.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -41397,7 +41397,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://fred.stlouisfed.org/docs/api/api_key.html",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -41706,7 +41706,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://info.figshare.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -42275,7 +42275,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://site.financialmodelingprep.com/pricing-plans",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -42535,7 +42535,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://finnhub.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -42592,7 +42592,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://firebase.google.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -42697,7 +42697,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://fireworks.ai/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -42905,7 +42905,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://dev.fitbit.com/legal/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -43023,7 +43023,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://fixer.io/plans",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -43203,7 +43203,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -44178,7 +44178,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.football-data.org/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -44233,7 +44233,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://business.foreca.com/weather-api/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -44592,7 +44592,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://foursquare.com/products/places-api",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -46661,7 +46661,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.gbif.org/developer/summary",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -47184,7 +47184,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.genius.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -47406,7 +47406,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.geoapify.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -47814,7 +47814,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.geocod.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -48236,7 +48236,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.geonames.org/export/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -48645,7 +48645,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.gettyimages.com/plans-and-pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -48977,7 +48977,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.giphy.com/terms/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -49236,7 +49236,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://github.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -49458,7 +49458,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://about.gitlab.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -49729,7 +49729,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://gnews.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -49988,7 +49988,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://marketingplatform.google.com/about/analytics-360/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -50271,7 +50271,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cloud.google.com/natural-language/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -50325,7 +50325,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cloud.google.com/products/translate/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -50430,7 +50430,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cloud.google.com/vision/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -50484,7 +50484,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.google.com/custom-search/v1/overview",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -50845,7 +50845,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ai.google.dev/gemini-api/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -51012,7 +51012,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.google.com/maps/billing-and-pricing/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -52047,7 +52047,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://groq.com/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -53337,7 +53337,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://haveibeenpwned.com/API/v3",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -53802,7 +53802,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.here.com/get-started/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -54173,7 +54173,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.heroku.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -55612,7 +55612,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://huggingface.co/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -55715,7 +55715,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.humanapi.co/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -55974,7 +55974,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://hunter.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -56587,7 +56587,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.ibm.com/products/watsonx-assistant/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -56640,7 +56640,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.ibm.com/products/natural-language-understanding",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -57417,7 +57417,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://iexcloud.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -57575,7 +57575,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://api-docs.igdb.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -57985,7 +57985,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://imagga.com/pricing.html",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -58244,7 +58244,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.imgix.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -58653,7 +58653,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -59169,7 +59169,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.infobip.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -59277,7 +59277,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.infura.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -59585,7 +59585,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.facebook.com/docs/instagram-api/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -60349,7 +60349,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ip-api.com/#pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -61382,7 +61382,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ipgeolocation.io/pricing.html",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -61642,7 +61642,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ipinfo.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -62013,7 +62013,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.ipqualityscore.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -62115,7 +62115,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ipstack.com/product",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -63312,7 +63312,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.jamendo.com/start",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -63581,7 +63581,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://jina.ai/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -64298,7 +64298,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -64883,7 +64883,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -65241,7 +65241,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.kaggle.com/terms",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -66065,7 +66065,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://kickbox.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -67142,7 +67142,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -68062,7 +68062,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.last.fm/api",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -69086,7 +69086,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://portal.libretranslate.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -69393,7 +69393,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://yandex.com/dev/translate/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -69498,7 +69498,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.linkedin.com/legal/l/api-terms-of-use",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -69604,7 +69604,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.linode.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -70116,7 +70116,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://locationiq.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -71154,7 +71154,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.lyft.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -71823,7 +71823,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mailgun.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -71939,7 +71939,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mailjet.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -72059,7 +72059,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://mailtrap.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -72577,7 +72577,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mapbox.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -72695,7 +72695,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.maptiler.com/cloud/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -73058,7 +73058,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://marketstack.com/product",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -73224,7 +73224,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.joinmastodon.org/api/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -73633,7 +73633,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://mediastack.com/product",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -74610,7 +74610,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://messagebird.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -74667,7 +74667,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://messari.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -74926,7 +74926,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://business.meteoblue.com/products/weather-apis/free-weather-api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -74992,7 +74992,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.meteomatics.com/en/sign-up",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -75920,7 +75920,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -76076,7 +76076,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://azure.microsoft.com/en-in/pricing/details/translator/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -76283,7 +76283,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://mistral.ai/technology/#pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -76447,7 +76447,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://mixpanel.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -76755,7 +76755,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://mockaroo.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -76960,7 +76960,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://modal.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -77373,7 +77373,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mongodb.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -77634,7 +77634,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://moralis.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -78208,7 +78208,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.musixmatch.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -78274,7 +78274,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mux.com/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -78738,7 +78738,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mysportsfeeds.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -79402,7 +79402,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://exoplanetarchive.ipac.caltech.edu",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -79555,7 +79555,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://api.nasa.gov/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -79713,7 +79713,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://data.nasdaq.com/publishers",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -80541,7 +80541,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://neon.tech/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -80850,7 +80850,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.netlify.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -81057,7 +81057,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.nytimes.com/get-started",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -81177,7 +81177,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://newsapi.org/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -81947,7 +81947,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.weather.gov/documentation/services-web-api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -82256,7 +82256,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://operations.osmfoundation.org/policies/nominatim/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -82725,7 +82725,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.notion.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -83555,7 +83555,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://numverify.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -83660,7 +83660,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.nutritionix.com/business/api",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -83724,7 +83724,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://build.nvidia.com/explore/discover",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -83986,7 +83986,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://ocr.space/ocrapi",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -84701,7 +84701,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.omdbapi.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -85526,7 +85526,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://openexchangerates.org/signup/free",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -85632,7 +85632,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://world.openfoodfacts.org/terms-of-use",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -88814,7 +88814,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://open-meteo.com/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -89038,7 +89038,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://openai.com/api/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -89095,7 +89095,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://help.openalex.org/api/authentication/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -89251,7 +89251,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://openaq.org/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -89417,7 +89417,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://opencagedata.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -89622,7 +89622,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://opencorporates.com/api/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -89790,7 +89790,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://open.fda.gov/apis/authentication/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -90263,7 +90263,7 @@
     ],
     "last_verified": "2026-09-26",
     "verified_by": "official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://openrouter.ai/pricing",
     "tier_verification_status": "official-primary-source",
     "uses": [
@@ -91048,7 +91048,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://openweathermap.org/price",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -91102,7 +91102,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://home.openweathermap.org/users/sign_up",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -92695,7 +92695,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.particle.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -93004,7 +93004,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.paypal.com/us/business/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -93621,7 +93621,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.perplexity.ai/getting-started/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -93942,7 +93942,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.pexels.com/api/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -94761,7 +94761,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.pinterest.com/docs/key-concepts/access-tiers/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -94939,7 +94939,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://pixabay.com/api/docs/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -95451,7 +95451,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://plaid.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -95507,7 +95507,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://planetscale.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -95816,7 +95816,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.plivo.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -96277,7 +96277,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://pokeapi.co/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -96799,7 +96799,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://polygon.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -97121,7 +97121,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://positionstack.com/product",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -97535,7 +97535,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://posthog.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -97692,7 +97692,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.postman.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -97797,7 +97797,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://postmarkapp.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -99546,7 +99546,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.ncbi.nlm.nih.gov/books/NBK25501/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -99909,7 +99909,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://pusher.com/channels/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -100472,7 +100472,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://goqr.me/api/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -101032,7 +101032,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.quicknode.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -101850,7 +101850,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://radar.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -102007,7 +102007,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://railway.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -102620,7 +102620,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://api.random.org/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -102929,7 +102929,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://randomuser.me/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -103082,7 +103082,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://rapidapi.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -103291,7 +103291,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://rawg.io/apidocs",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -103447,7 +103447,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://razorpay.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -103958,7 +103958,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.reddit.com/wiki/api-terms/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -104129,7 +104129,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://redis.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -104540,7 +104540,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.remove.bg/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -104595,7 +104595,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://render.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -104906,7 +104906,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://replicate.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -105284,7 +105284,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://resend.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -105389,7 +105389,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://restcountries.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -106017,7 +106017,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.riotgames.com/policies/general",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -106186,7 +106186,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://roboflow.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -106390,7 +106390,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.rome2rio.com/documentation",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -106803,7 +106803,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.runpod.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -107419,7 +107419,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.sanity.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -108086,7 +108086,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.scraperapi.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -108300,7 +108300,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.scrapingbee.com/pricing/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -109482,7 +109482,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://segment.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -109637,7 +109637,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.semanticscholar.org/product/api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -109895,7 +109895,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://sendgrid.com/en-us/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -110103,7 +110103,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://sentry.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -110259,7 +110259,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://serpapi.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -110935,7 +110935,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://help.shodan.io/the-basics/credit-types-explained",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -111106,7 +111106,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.shopify.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -111672,7 +111672,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.shutterstock.com/developer/api",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -111878,7 +111878,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.sinch.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -112086,7 +112086,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.skyscanner.net/docs/getting-started/authentication",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -112447,7 +112447,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.smartystreets.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -113622,7 +113622,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.soundcloud.com/docs/api/rate-limits",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -114196,7 +114196,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.sparkpost.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -114354,7 +114354,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://spoonacular.com/food-api/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -114711,7 +114711,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.sportradar.com/getting-started/docs/your-account",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -114867,7 +114867,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://sportsdata.io/developers/apis",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -115025,7 +115025,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.spotify.com/terms",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -115437,7 +115437,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://squareup.com/us/en/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -115697,7 +115697,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://platform.stability.ai/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -116362,7 +116362,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://partner.steamgames.com/doc/webapi_overview",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -116822,7 +116822,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://stormglass.io/pricing/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -116981,7 +116981,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://strapi.io/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -117088,7 +117088,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.strava.com/docs/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -117206,7 +117206,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://stripe.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -117666,7 +117666,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://supabase.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -118484,7 +118484,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.systran.net",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -118946,7 +118946,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://tavily.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -119458,7 +119458,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://core.telegram.org/bots/api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -119729,7 +119729,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://telnyx.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -120393,7 +120393,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.textmagic.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -120755,7 +120755,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://thegraph.com/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -120860,7 +120860,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://open-platform.theguardian.com/access/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -121275,7 +121275,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.theaudiodb.com/pricing.php",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -121381,7 +121381,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.thecocktaildb.com/premium.php",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -121499,7 +121499,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.themealdb.com/premium.php",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -121666,7 +121666,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.thesportsdb.com/api.php",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -121784,7 +121784,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://thingspeak.com/prices/thingspeak_standard",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -122444,7 +122444,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developers.tiktok.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -122855,7 +122855,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://tinypng.com/developers#pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -122959,7 +122959,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://tinyurl.com/app/dev",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -123218,7 +123218,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.themoviedb.org/docs/faq",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -123386,7 +123386,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.together.ai/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -123694,7 +123694,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://app.tomorrow.io/signup",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -123800,7 +123800,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.tomtom.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -124211,7 +124211,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://tradier.com/individuals/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -126838,7 +126838,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://tripadvisor-content-api.readme.io/reference/overview",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -127454,7 +127454,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://twelvedata.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -127560,7 +127560,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.twilio.com/en-us/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -127714,7 +127714,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://dev.twitch.tv",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -128137,7 +128137,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.uber.com/docs/drivers/references/api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -128598,7 +128598,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.data.gov.uk",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -129424,7 +129424,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://unsplash.com/developers",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -129734,7 +129734,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://upstash.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -130404,7 +130404,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://urlscan.io/docs/api/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -130509,7 +130509,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.census.gov/data/developers/guidance/api-user-guide.API_Key.html",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -131021,7 +131021,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -131341,7 +131341,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://earthquake.usgs.gov/data/comcat/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -132520,7 +132520,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://vercel.com/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -133238,7 +133238,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.vimeo.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -133407,7 +133407,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.virustotal.com/reference/public-vs-premium-api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -133474,7 +133474,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.visualcrossing.com/weather-api/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -133683,7 +133683,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.vonage.com/communications-apis/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -133838,7 +133838,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.voyageai.com/docs/pricing",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -135018,7 +135018,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.weatherapi.com/pricing.aspx",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -135073,7 +135073,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://cdn.weatherbit.io/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -135140,7 +135140,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://weatherstack.com/pricing",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -135768,7 +135768,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://webz.io/pricing/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -136538,7 +136538,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.who.int/data/gho/info/gho-odata-api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -136745,7 +136745,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -136962,7 +136962,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.mediawiki.org/wiki/API:Main_page",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -137295,7 +137295,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://wit.ai/faq",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -137350,7 +137350,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.withings.com/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -137455,7 +137455,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://products.wolframalpha.com/api/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -137659,7 +137659,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://woocommerce.com/products/woocommerce/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -137917,7 +137917,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://aqicn.org/api/",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -138023,7 +138023,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://data.worldbank.org/summary-terms-of-use",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -138446,7 +138446,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://developer.twitter.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -138500,7 +138500,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-doc-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://docs.x.ai/docs/models",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -139060,7 +139060,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.xweather.com/products/weather-api",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -139369,7 +139369,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://terms.yelp.com/tos/en_us/20240101_en_us.html",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -139729,7 +139729,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "manual-official-source-review",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://console.cloud.google.com/apis/library/youtube.googleapis.com",
     "tier_verification_status": "manually-reviewed",
     "uses": [
@@ -139987,7 +139987,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://about.zenodo.org/",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -140193,7 +140193,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.zerobounce.net/pricing.html",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -140649,7 +140649,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "Not publicly stated",
     "tier_verification_status": "manually-verified",
     "uses": [
@@ -140855,7 +140855,7 @@
     ],
     "last_verified": "2026-09-25",
     "verified_by": "official-source-verification",
-    "status": "active",
+    "status": "needs re-verification",
     "tier_verification_url": "https://www.zoho.com/zeptomail/pricing.html",
     "tier_verification_status": "manually-verified",
     "uses": [
